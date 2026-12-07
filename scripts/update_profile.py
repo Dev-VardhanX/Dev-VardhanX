@@ -161,11 +161,11 @@ def build_telemetry(d: dict) -> str:
     if rest:
         langs.append(("Other", rest))
     shades = ["#FFFFFF", "#CCCCCC", "#999999", "#6E6E6E", "#4A4A4A"]
-    bar_x, bar_w, y0 = 548, 258, 60
+    bar_x, bar_w, y0 = 576, 234, 60
     for idx, (name, b) in enumerate(langs):
         pct = b / total * 100
         yy = y0 + idx * 24
-        parts.append(f'<text x="398" y="{yy + 10}" font-family="{MONO}" font-size="11" font-weight="600" fill="#E5E5E5">{name}</text>')
+        parts.append(f'<text x="398" y="{yy + 10}" font-family="{MONO}" font-size="10" font-weight="600" fill="#E5E5E5">{name}</text>')
         parts.append(f'<rect x="{bar_x}" y="{yy}" width="{bar_w}" height="12" rx="3" fill="#141414"/>')
         parts.append(f'<rect x="{bar_x}" y="{yy}" width="{max(8.0, pct / 100 * bar_w):.1f}" height="12" rx="3" fill="{shades[idx]}"/>')
         parts.append(f'<text x="868" y="{yy + 10}" font-family="{MONO}" font-size="10.5" fill="#A3A3A3" text-anchor="end">{pct:4.1f}%</text>')
@@ -197,7 +197,7 @@ def patch_hero(d: dict) -> str:
     stats = {
         "101.0": f'{d["repo_count"]} PUBLIC REPOS',
         "239.0": f'{d["commits_1y"]} COMMITS (1Y)',
-        "410.0": f'{d["stars"]} STARS · {d["followers"]} FOLLOWERS',
+        "425.0": f'{d["stars"]} STARS · {d["followers"]} FOLLOWERS',
     }
     for x, text in stats.items():
         svg = re.sub(rf'(<text x="{re.escape(x)}"[^>]*>)[^<]*(</text>)', rf"\g<1>{text}\g<2>", svg, count=1)

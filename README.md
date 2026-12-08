@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="./assets/hero.svg?v=69f8cd4b" width="100%" alt="Dev Vardhan — B.Tech CSE (AI & ML) @ RKGIT" />
+<img src="./assets/hero.svg?v=f202c836" width="100%" alt="Dev Vardhan — B.Tech CSE (AI & ML) @ RKGIT" />
 
 <br /><br />
 
-<img src="./assets/telemetry.svg?v=69f8cd4b" width="100%" alt="Engineering Domain Radar, Live Language Distribution & Activity Curve" />
+<img src="./assets/telemetry.svg?v=f202c836" width="100%" alt="Engineering Domain Radar, Live Language Distribution & Activity Curve" />
 
 ### Selected Work
 

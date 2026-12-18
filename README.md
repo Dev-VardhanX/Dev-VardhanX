@@ -1,25 +1,25 @@
 <div align="center">
 
-<img src="./assets/hero.svg?v=a1f396f7" width="100%" alt="Dev Vardhan — B.Tech CSE (AI & ML) @ RKGIT" />
-
-<br /><br />
-
-<img src="./assets/telemetry.svg?v=a1f396f7" width="100%" alt="Engineering Domain Radar, Live Language Distribution & Activity Curve" />
-
-### Selected Work
-
-<a href="https://github.com/Dev-VardhanX/PyazLens"><img src="./assets/proj-pyazlens.svg" width="400" alt="PyazLens" /></a>
-<a href="https://github.com/Dev-VardhanX/Ishara"><img src="./assets/proj-ishara.svg" width="400" alt="Ishara" /></a>
-<a href="https://github.com/Dev-VardhanX/RKGIT-One"><img src="./assets/proj-rkgit.svg" width="400" alt="RKGIT-One" /></a>
-<a href="https://github.com/Dev-VardhanX/SnapShop"><img src="./assets/proj-snapshop.svg" width="400" alt="SnapShop" /></a>
-<a href="https://github.com/Dev-VardhanX/Sawal"><img src="./assets/proj-sawal.svg" width="400" alt="Sawal" /></a>
-<a href="https://github.com/Dev-VardhanX/VALUE"><img src="./assets/proj-value.svg" width="400" alt="VALUE" /></a>
-
-### Connect
-
-<a href="mailto:dev0vardhan@gmail.com"><img src="./assets/btn-email.svg" width="23%" alt="Email" /></a>
-<a href="https://www.linkedin.com/in/dev-vardhan-580698372/"><img src="./assets/btn-linkedin.svg" width="23%" alt="LinkedIn" /></a>
-<a href="https://leetcode.com/u/_dev_0/"><img src="./assets/btn-leetcode.svg" width="23%" alt="LeetCode" /></a>
-<a href="https://codeforces.com/profile/Dev_Vardhan"><img src="./assets/btn-codeforces.svg" width="23%" alt="Codeforces" /></a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/specimen-dark.svg?v=f0678cdd" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/specimen-light.svg?v=f0678cdd" />
+  <img alt="Dev Vardhan — Live Computational Monograph" src="./assets/specimen-light.svg?v=f0678cdd" width="100%" />
+</picture>
 
 </div>
+
+| System | Architecture & Stack |
+| :--- | :--- |
+| `01` [**PyazLens**](https://github.com/Dev-VardhanX/PyazLens) | YOLO11n-seg + EfficientNet-B0 onion grading, bilingual PDFs ([live](https://pyazlens.vercel.app/)) · `Python` `Kotlin` `FastAPI` `Supabase` |
+| `02` [**Ishara**](https://github.com/Dev-VardhanX/Ishara) | Two-way ISL/ASL translator, 21-landmark MediaPipe & 3D avatar ([live](https://ishara-web-gamma.vercel.app/)) · `React` `TypeScript` `Three.js` |
+| `03` [**RKGIT-One**](https://github.com/Dev-VardhanX/RKGIT-One) | Campus super-app, 29-dept notices, FCM alerts & encrypted ERP ([live](https://rkgit-one.vercel.app/)) · `Kotlin` `Compose` `Supabase` |
+| `04` [**SnapShop**](https://github.com/Dev-VardhanX/SnapShop) | Camera item scanner, Gemini 1.5 Flash + ML Kit & price compare · `Kotlin` `CameraX` `Room` |
+| `05` [**Sawal**](https://github.com/Dev-VardhanX/Sawal) | Quiz platform with DOCX/PDF/OCR import, A4 PDF & PNG export · `Kotlin` `Compose` `Hilt` |
+| `06` [**VALUE**](https://github.com/Dev-VardhanX/VALUE) | Minimalist monochrome timer & stopwatch with 7 themes · `Kotlin` `Compose` `DataStore` |
+
+<p align="center">
+  <a href="mailto:dev0vardhan@gmail.com"><code>email</code></a> ·
+  <a href="https://www.linkedin.com/in/dev-vardhan-580698372/"><code>linkedin</code></a> ·
+  <a href="https://leetcode.com/u/_dev_0/"><code>leetcode</code></a> ·
+  <a href="https://codeforces.com/profile/Dev_Vardhan"><code>codeforces</code></a>
+</p>

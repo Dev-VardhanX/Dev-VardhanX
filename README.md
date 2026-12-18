@@ -15,7 +15,7 @@
 | `03` [**RKGIT-One**](https://github.com/Dev-VardhanX/RKGIT-One) | Campus super-app, 29-dept notices, FCM alerts & encrypted ERP ([live](https://rkgit-one.vercel.app/)) · `Kotlin` `Compose` `Supabase` |
 | `04` [**SnapShop**](https://github.com/Dev-VardhanX/SnapShop) | Camera item scanner, Gemini 1.5 Flash + ML Kit & price compare · `Kotlin` `CameraX` `Room` |
 | `05` [**Sawal**](https://github.com/Dev-VardhanX/Sawal) | Quiz platform with DOCX/PDF/OCR import, A4 PDF & PNG export · `Kotlin` `Compose` `Hilt` |
-| `06` [**VALUE**](https://github.com/Dev-VardhanX/VALUE) | Minimalist monochrome timer & stopwatch with 7 themes · `Kotlin` `Compose` `DataStore` |
+| `06` [**VALUE**](https://github.com/Dev-VardhanX/VALUE) | Minimalist monochrome timer & stopwatch with 7 themes ([play store](https://play.google.com/store/apps/details?id=com.devvardhan.value&hl=en_IN)) · `Kotlin` `Compose` `DataStore` |
 
 <p align="center">
   <a href="mailto:dev0vardhan@gmail.com"><code>email</code></a> ·

@@ -16,6 +16,7 @@
 | `04` [**SnapShop**](https://github.com/Dev-VardhanX/SnapShop) | Camera item scanner, Gemini 1.5 Flash + ML Kit & price compare · `Kotlin` `CameraX` `Room` |
 | `05` [**Sawal**](https://github.com/Dev-VardhanX/Sawal) | Quiz platform with DOCX/PDF/OCR import, A4 PDF & PNG export · `Kotlin` `Compose` `Hilt` |
 | `06` [**VALUE**](https://github.com/Dev-VardhanX/VALUE) | Minimalist monochrome timer & stopwatch with 7 themes ([play store](https://play.google.com/store/apps/details?id=com.devvardhan.value&hl=en_IN)) · `Kotlin` `Compose` `DataStore` |
+| `07` **PicEdit** | Android image toolkit app (private repo · Play Store soon) · `Kotlin` `Android` |
 
 <p align="center">
   <a href="mailto:dev0vardhan@gmail.com"><code>email</code></a> ·

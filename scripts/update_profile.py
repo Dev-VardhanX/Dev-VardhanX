@@ -323,10 +323,10 @@ def build_specimen(d: dict, mode: str) -> str:
     # =========================================================================
     # A) 4-cell Metric Ledger (y = 136 .. 188)
     metrics = [
-        (16, 108, "REPOS", str(d["repo_count"])),
-        (124, 114, "COMMITS · 1Y", str(d["commits_1y"])),
-        (244, 122, "STREAK / MAX", f'{d["cur_streak"]}d / {d["best_streak"]}d'),
-        (372, 92, "STARS / FLW", f'{d["stars"]} / {d["followers"]}'),
+        (16, 82, "REPOS", str(d["repo_count"])),
+        (120, 102, "CONTRIBS · 1Y", str(d["contribs_1y"])),
+        (244, 112, "STREAK / MAX", f'{d["cur_streak"]}d / {d["best_streak"]}d'),
+        (378, 86, "STARS / FLW", f'{d["stars"]} / {d["followers"]}'),
     ]
     for idx, (mx, mw, lbl, val) in enumerate(metrics):
         parts.append(f'<text x="{mx}" y="144" font-family="{MONO}" font-size="9" letter-spacing="1.2" fill="{t["muted"]}">{lbl}</text>')

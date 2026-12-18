@@ -12,7 +12,7 @@
 | :--- | :--- |
 | `01` [**PyazLens**](https://github.com/Dev-VardhanX/PyazLens) | YOLO11n-seg + EfficientNet-B0 onion grading, bilingual PDFs ([live](https://pyazlens.vercel.app/)) · `Python` `Kotlin` `FastAPI` `Supabase` |
 | `02` [**Ishara**](https://github.com/Dev-VardhanX/Ishara) | Two-way ISL/ASL translator, 21-landmark MediaPipe & 3D avatar ([live](https://ishara-web-gamma.vercel.app/)) · `React` `TypeScript` `Three.js` |
-| `03` [**RKGIT-One**](https://github.com/Dev-VardhanX/RKGIT-One) | Campus super-app, 29-dept notices, FCM alerts & encrypted ERP ([live](https://rkgit-one.vercel.app/)) · `Kotlin` `Compose` `Supabase` |
+| `03` [**RKGIT-One**](https://github.com/Dev-VardhanX/RKGIT-One) | Campus super-app, notes, events, notices, FCM alerts & encrypted ERP viewer ([live](https://rkgit-one.vercel.app/)) · `Kotlin` `Compose` `Supabase` |
 | `04` [**SnapShop**](https://github.com/Dev-VardhanX/SnapShop) | Camera item scanner, Gemini 1.5 Flash + ML Kit & price compare · `Kotlin` `CameraX` `Room` |
 | `05` [**Sawal**](https://github.com/Dev-VardhanX/Sawal) | Quiz platform with DOCX/PDF/OCR import, A4 PDF & PNG export · `Kotlin` `Compose` `Hilt` |
 | `06` [**VALUE**](https://github.com/Dev-VardhanX/VALUE) | Minimalist monochrome timer & stopwatch with 7 themes ([play store](https://play.google.com/store/apps/details?id=com.devvardhan.value&hl=en_IN)) · `Kotlin` `Compose` `DataStore` |

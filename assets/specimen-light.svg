@@ -100,11 +100,11 @@
 <line x1="16" y1="368" x2="464" y2="368" stroke="#E4E4E7" stroke-width="1"/>
 <text x="16" y="390" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="600" letter-spacing="1.4" fill="#52525B">02 // CODEBASE SPECTRUM</text>
 <text x="464" y="390" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#52525B" text-anchor="end">H = 1.24 BITS</text>
-<rect x="16.0" y="404.0" width="343.2" height="9.0" rx="1.5" fill="#09090B"/>
-<rect x="361.2" y="404.0" width="43.7" height="9.0" rx="1.5" fill="#3F3F46"/>
-<rect x="406.9" y="404.0" width="18.7" height="9.0" rx="1.5" fill="#71717A"/>
-<rect x="427.7" y="404.0" width="14.3" height="9.0" rx="1.5" fill="#A1A1AA"/>
-<rect x="443.9" y="404.0" width="20.1" height="9.0" rx="1.5" fill="#D4D4D8"/>
+<rect x="16.0" y="404.0" width="343.1" height="9.0" rx="1.5" fill="#09090B"/>
+<rect x="361.1" y="404.0" width="43.6" height="9.0" rx="1.5" fill="#3F3F46"/>
+<rect x="406.7" y="404.0" width="18.7" height="9.0" rx="1.5" fill="#71717A"/>
+<rect x="427.4" y="404.0" width="14.3" height="9.0" rx="1.5" fill="#A1A1AA"/>
+<rect x="443.7" y="404.0" width="20.3" height="9.0" rx="1.5" fill="#D4D4D8"/>
 <rect x="16.0" y="430.5" width="7.5" height="7.5" rx="1.2" fill="#09090B"/>
 <text x="30.0" y="438.0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="600" fill="#27272A">Jupyter Notebook</text>
 <text x="228.0" y="438.0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#52525B" text-anchor="end">78.0%</text>

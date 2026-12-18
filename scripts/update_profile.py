@@ -310,7 +310,7 @@ def build_specimen(d: dict, mode: str) -> str:
         f'<animate attributeName="opacity" values="0.7;0" dur="2.6s" repeatCount="indefinite"/>'
         f'</circle>'
     )
-    parts.append(f'<text x="34" y="100" font-family="{MONO}" font-size="10.5" letter-spacing="1.1" fill="{t["ink2"]}">ANDROID (KOTLIN)  /  COMPUTER VISION (YOLO11)  /  FULL-STACK</text>')
+    parts.append(f'<text x="34" y="100" font-family="{MONO}" font-size="10.5" letter-spacing="1.1" fill="{t["ink2"]}">ANDROID (KOTLIN)  /  FULL-STACK</text>')
 
     # Header hairline
     parts.append(f'<line x1="16" y1="118" x2="944" y2="118" stroke="{t["rule"]}" stroke-width="1"/>')

@@ -1,9 +1,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/specimen-dark.svg?v=058c7ed9" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/specimen-light.svg?v=058c7ed9" />
-  <img alt="Dev Vardhan — Live Computational Monograph" src="./assets/specimen-light.svg?v=058c7ed9" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/specimen-dark.svg?v=2d611cfe" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/specimen-light.svg?v=2d611cfe" />
+  <img alt="Dev Vardhan — Live Computational Monograph" src="./assets/specimen-light.svg?v=2d611cfe" width="100%" />
 </picture>
 
 </div>
